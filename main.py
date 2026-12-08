@@ -9,8 +9,8 @@ one line, no trailing newline.
 import os
 
 LINE = (
-    "SorryCoin: the first memecoin that rug-pulls you politely, "
-    "then mails a handwritten apology and a 10% coupon for your next loss."
+    "OopsCoin: the first memecoin to rug its own liquidity pool "
+    "by accident, and holders get a 10% coupon for their next loss."
 )
 
 
